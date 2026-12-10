@@ -1,10 +1,10 @@
 {
-  "cursor": 36,
-  "totalSearches": 56,
+  "cursor": 14,
+  "totalSearches": 28,
   "checkedThisRun": 6,
   "discoveryMonthCursor": 2,
   "exploredMonth": null,
-  "exploredCandidates": 23,
+  "exploredCandidates": 13,
   "flexibleDealsChecked": 3,
   "splitTicketsChecked": 1,
   "splitComparisons": [
@@ -14,16 +14,16 @@
       "departureDate": "2026-12-11",
       "returnDate": "2026-12-14",
       "currency": "USD",
-      "splitPrice": 271,
-      "roundTripPrice": 251
+      "splitPrice": 315,
+      "roundTripPrice": 296
     }
   ],
   "returnVerificationsAttempted": 0,
   "returnVerificationsPassed": 0,
   "providerStats": {
     "attempted": 13,
-    "successful": 9,
-    "failed": 4,
+    "successful": 13,
+    "failed": 0,
     "skipped": 0,
     "byKind": {
       "date-first-return": {
@@ -43,8 +43,8 @@
       },
       "exact": {
         "attempted": 6,
-        "successful": 2,
-        "failed": 4
+        "successful": 6,
+        "failed": 0
       },
       "split-outbound": {
         "attempted": 1,
@@ -57,14 +57,9 @@
         "failed": 0
       }
     },
-    "errors": [
-      "SerpApi error for SIN-PEN: Google Flights hasn't returned any results for this query.",
-      "SerpApi error for SIN-CEB: Google Flights hasn't returned any results for this query.",
-      "SerpApi error for SIN-CGK: Google Flights hasn't returned any results for this query.",
-      "SerpApi error for SIN-DPS: Google Flights hasn't returned any results for this query."
-    ]
+    "errors": []
   },
-  "lastCompletedAt": "2026-12-08T18:12:40.618Z",
+  "lastCompletedAt": "2026-12-10T22:30:59.052Z",
   "alerts": {
     "SIN:KUL:one-way:2026-08-21::protected": {
       "price": 82,
@@ -88,33 +83,31 @@
   "quota": {
     "planName": "Free Plan",
     "monthlyLimit": 250,
-    "usedThisMonth": 133,
-    "remaining": 117,
+    "usedThisMonth": 146,
+    "remaining": 104,
     "reserveSearches": 10,
-    "spendableThisRun": 107,
+    "spendableThisRun": 94,
     "renewalDate": "2026-12-12",
     "after": {
       "planName": "Free Plan",
       "monthlyLimit": 250,
-      "usedThisMonth": 143,
-      "remaining": 107,
+      "usedThisMonth": 157,
+      "remaining": 93,
       "reserveSearches": 10,
-      "spendableThisRun": 97,
+      "spendableThisRun": 83,
       "renewalDate": "2026-12-12"
     },
-    "providerUsageDelta": 10
+    "providerUsageDelta": 11
   },
   "coverage": {
     "eligibleSearches": 28,
-    "recentlyCoveredSearches": 8,
-    "recentlySuccessfulSearches": 8,
-    "coveragePercent": 29,
+    "recentlyCoveredSearches": 11,
+    "recentlySuccessfulSearches": 11,
+    "coveragePercent": 39,
     "destinationCount": 14,
     "staleDestinations": [
       "KUL",
       "BKK",
-      "HKT",
-      "CNX",
       "MNL",
       "TPE"
     ],
@@ -4376,11 +4369,11 @@
       "tripType": "one-way",
       "searchStrategy": "standard",
       "kind": "explore-verify",
-      "lastAttemptAt": "2026-12-08T18:13:11.934Z",
-      "lastSuccessAt": "2026-12-08T18:13:11.934Z",
-      "lastOfferAt": "2026-12-08T18:13:11.934Z",
+      "lastAttemptAt": "2026-12-10T22:31:27.033Z",
+      "lastSuccessAt": "2026-12-10T22:31:27.033Z",
+      "lastOfferAt": "2026-12-10T22:31:27.033Z",
       "lastError": null,
-      "runId": "2026-12-08T18:12:40.618Z"
+      "runId": "2026-12-10T22:30:59.052Z"
     },
     "exact|sin-student-budget-aug-dec-2026|SIN|HKG|2026-10-06|2026-10-08|round-trip|standard|ECONOMY|1|0|0": {
       "routeId": "sin-student-budget-aug-dec-2026",
@@ -5471,11 +5464,11 @@
       "tripType": "round-trip",
       "searchStrategy": "standard",
       "kind": "explore-verify",
-      "lastAttemptAt": "2026-12-08T18:13:11.091Z",
-      "lastSuccessAt": "2026-12-08T18:13:11.091Z",
-      "lastOfferAt": "2026-12-08T18:13:11.091Z",
+      "lastAttemptAt": "2026-12-10T22:31:13.735Z",
+      "lastSuccessAt": "2026-12-10T22:31:13.735Z",
+      "lastOfferAt": "2026-12-10T22:31:13.735Z",
       "lastError": null,
-      "runId": "2026-12-08T18:12:40.618Z"
+      "runId": "2026-12-10T22:30:59.052Z"
     },
     "exact|sin-student-budget-aug-dec-2026|SIN|DPS|2026-11-10|2026-11-12|round-trip|standard|ECONOMY|1|0|0": {
       "routeId": "sin-student-budget-aug-dec-2026",
@@ -6536,11 +6529,11 @@
       "tripType": "round-trip",
       "searchStrategy": "standard",
       "kind": "exact",
-      "lastAttemptAt": "2026-11-29T15:28:57.167Z",
-      "lastSuccessAt": "2026-11-29T15:28:57.167Z",
-      "lastOfferAt": "2026-11-29T15:28:57.167Z",
+      "lastAttemptAt": "2026-12-10T22:31:34.033Z",
+      "lastSuccessAt": "2026-12-10T22:31:34.033Z",
+      "lastOfferAt": "2026-12-10T22:31:34.033Z",
       "lastError": null,
-      "runId": "2026-11-29T15:28:20.318Z"
+      "runId": "2026-12-10T22:30:59.052Z"
     },
     "exact|sin-student-budget-aug-dec-2026|SIN|HKT|2026-11-10||one-way|standard|ECONOMY|1|0|0": {
       "routeId": "sin-student-budget-aug-dec-2026",
@@ -6611,11 +6604,11 @@
       "tripType": "round-trip",
       "searchStrategy": "standard",
       "kind": "exact",
-      "lastAttemptAt": "2026-11-12T15:06:27.370Z",
-      "lastSuccessAt": "2026-11-12T15:06:27.370Z",
-      "lastOfferAt": "2026-11-12T15:06:27.370Z",
+      "lastAttemptAt": "2026-12-10T22:31:36.487Z",
+      "lastSuccessAt": "2026-12-10T22:31:36.487Z",
+      "lastOfferAt": "2026-12-10T22:31:36.487Z",
       "lastError": null,
-      "runId": "2026-11-12T15:05:46.264Z"
+      "runId": "2026-12-10T22:30:59.052Z"
     },
     "exact|sin-student-budget-aug-dec-2026|SIN|HKT|2026-11-13||one-way|standard|ECONOMY|1|0|0": {
       "routeId": "sin-student-budget-aug-dec-2026",
@@ -6656,11 +6649,11 @@
       "tripType": "round-trip",
       "searchStrategy": "standard",
       "kind": "exact",
-      "lastAttemptAt": "2026-12-02T02:11:50.536Z",
-      "lastSuccessAt": "2026-12-02T02:11:50.536Z",
-      "lastOfferAt": "2026-12-02T02:11:50.536Z",
+      "lastAttemptAt": "2026-12-10T22:31:53.744Z",
+      "lastSuccessAt": "2026-12-10T22:31:53.744Z",
+      "lastOfferAt": "2026-12-10T22:31:53.744Z",
       "lastError": null,
-      "runId": "2026-12-02T02:11:18.369Z"
+      "runId": "2026-12-10T22:30:59.052Z"
     },
     "exact|sin-student-budget-aug-dec-2026|SIN|MNL|2026-11-20||one-way|standard|ECONOMY|1|0|0": {
       "routeId": "sin-student-budget-aug-dec-2026",
@@ -6731,11 +6724,11 @@
       "tripType": "round-trip",
       "searchStrategy": "standard",
       "kind": "exact",
-      "lastAttemptAt": "2026-12-02T02:12:05.169Z",
-      "lastSuccessAt": "2026-12-02T02:12:05.169Z",
-      "lastOfferAt": "2026-12-02T02:12:05.169Z",
+      "lastAttemptAt": "2026-12-10T22:32:02.763Z",
+      "lastSuccessAt": "2026-12-10T22:32:02.763Z",
+      "lastOfferAt": "2026-12-10T22:32:02.763Z",
       "lastError": null,
-      "runId": "2026-12-02T02:11:18.369Z"
+      "runId": "2026-12-10T22:30:59.052Z"
     },
     "exact|sin-student-budget-aug-dec-2026|SIN|TPE|2026-11-20||one-way|standard|ECONOMY|1|0|0": {
       "routeId": "sin-student-budget-aug-dec-2026",
@@ -7016,11 +7009,11 @@
       "tripType": "round-trip",
       "searchStrategy": "standard",
       "kind": "exact",
-      "lastAttemptAt": "2026-11-24T17:37:06.042Z",
-      "lastSuccessAt": "2026-11-24T17:37:06.042Z",
-      "lastOfferAt": "2026-11-24T17:37:06.042Z",
+      "lastAttemptAt": "2026-12-10T22:31:45.881Z",
+      "lastSuccessAt": "2026-12-10T22:31:45.881Z",
+      "lastOfferAt": "2026-12-10T22:31:45.881Z",
       "lastError": null,
-      "runId": "2026-11-24T17:36:35.054Z"
+      "runId": "2026-12-10T22:30:59.052Z"
     },
     "exact|sin-student-budget-aug-dec-2026|SIN|CGK|2026-11-24||one-way|standard|ECONOMY|1|0|0": {
       "routeId": "sin-student-budget-aug-dec-2026",
@@ -7196,11 +7189,11 @@
       "tripType": "round-trip",
       "searchStrategy": "standard",
       "kind": "explore-verify",
-      "lastAttemptAt": "2026-12-08T18:13:15.079Z",
-      "lastSuccessAt": "2026-12-08T18:13:15.079Z",
-      "lastOfferAt": "2026-12-08T18:13:15.079Z",
+      "lastAttemptAt": "2026-12-10T22:31:19.708Z",
+      "lastSuccessAt": "2026-12-10T22:31:19.708Z",
+      "lastOfferAt": "2026-12-10T22:31:19.708Z",
       "lastError": null,
-      "runId": "2026-12-08T18:12:40.618Z"
+      "runId": "2026-12-10T22:30:59.052Z"
     },
     "exact|sin-student-budget-aug-dec-2026|SIN|DPS|2026-12-08||one-way|standard|ECONOMY|1|0|0": {
       "routeId": "sin-student-budget-aug-dec-2026",
@@ -7226,11 +7219,11 @@
       "tripType": "one-way",
       "searchStrategy": "split-outbound",
       "kind": "split-outbound",
-      "lastAttemptAt": "2026-12-08T18:13:30.570Z",
-      "lastSuccessAt": "2026-12-08T18:13:30.570Z",
-      "lastOfferAt": "2026-12-08T18:13:30.570Z",
+      "lastAttemptAt": "2026-12-10T22:32:07.858Z",
+      "lastSuccessAt": "2026-12-10T22:32:07.858Z",
+      "lastOfferAt": "2026-12-10T22:32:07.858Z",
       "lastError": null,
-      "runId": "2026-12-08T18:12:40.618Z"
+      "runId": "2026-12-10T22:30:59.052Z"
     },
     "split-inbound|split-SIN-TPE-inbound|TPE|SIN|2026-12-14||one-way|split-inbound|ECONOMY|1|0|0": {
       "routeId": "split-SIN-TPE-inbound",
@@ -7241,31 +7234,46 @@
       "tripType": "one-way",
       "searchStrategy": "split-inbound",
       "kind": "split-inbound",
-      "lastAttemptAt": "2026-12-08T18:13:32.714Z",
-      "lastSuccessAt": "2026-12-08T18:13:32.714Z",
-      "lastOfferAt": "2026-12-08T18:13:32.714Z",
+      "lastAttemptAt": "2026-12-10T22:32:09.157Z",
+      "lastSuccessAt": "2026-12-10T22:32:09.157Z",
+      "lastOfferAt": "2026-12-10T22:32:09.157Z",
       "lastError": null,
-      "runId": "2026-12-08T18:12:40.618Z"
+      "runId": "2026-12-10T22:30:59.052Z"
+    },
+    "exact|sin-student-budget-aug-dec-2026|SIN|DPS|2026-12-11||one-way|standard|ECONOMY|1|0|0": {
+      "routeId": "sin-student-budget-aug-dec-2026",
+      "origin": "SIN",
+      "destination": "DPS",
+      "departureDate": "2026-12-11",
+      "returnDate": "",
+      "tripType": "one-way",
+      "searchStrategy": "standard",
+      "kind": "exact",
+      "lastAttemptAt": "2026-12-10T22:32:04.201Z",
+      "lastSuccessAt": "2026-12-10T22:32:04.201Z",
+      "lastOfferAt": "2026-12-10T22:32:04.201Z",
+      "lastError": null,
+      "runId": "2026-12-10T22:30:59.052Z"
     }
   },
   "promotions": {
     "airasia-sg": {
       "fingerprint": "af0050a1c54e1f25592455e0c57a967a3269c0affeb74fbbab759df86966a0dc",
-      "checkedAt": "2026-12-08T18:13:33.207Z",
+      "checkedAt": "2026-12-10T22:32:09.684Z",
       "url": "https://www.airasia.com/promotions/sg/",
       "candidateFingerprint": null,
       "candidateSeenCount": 0
     },
     "scoot-deals": {
       "fingerprint": "0398bc25439153aa3977f4ce91ff214da05abd33ea962500bec41e3db44b6830",
-      "checkedAt": "2026-12-08T18:13:35.790Z",
+      "checkedAt": "2026-12-10T22:32:11.004Z",
       "url": "https://www.flyscoot.com/en/discover/unbeatable-travel-deals",
-      "candidateFingerprint": null,
-      "candidateSeenCount": 0
+      "candidateFingerprint": "e6d1daf48606578e0d4c2309cbca3d02a791eba63de4ff11f3e962b88aab167e",
+      "candidateSeenCount": 1
     }
   },
   "promotionErrors": [],
-  "lastRunAt": "2026-12-08T18:12:40.618Z",
+  "lastRunAt": "2026-12-10T22:30:59.052Z",
   "constructionEvidence": {
     "split-SIN-PEN": {
       "lastSelectedAt": "2026-07-20T09:32:27.473Z",
@@ -7360,12 +7368,13 @@
       ]
     },
     "split-SIN-TPE": {
-      "lastSelectedAt": "2026-12-08T18:12:40.618Z",
-      "score": 28,
-      "expectedSavings": null,
-      "expectedSavingsPercent": null,
+      "lastSelectedAt": "2026-12-10T22:30:59.052Z",
+      "score": 42.69,
+      "expectedSavings": 25,
+      "expectedSavingsPercent": 8,
       "evidence": [
-        "recent outbound one-way 132"
+        "recent outbound one-way 132",
+        "recent reverse one-way 139"
       ]
     }
   },
