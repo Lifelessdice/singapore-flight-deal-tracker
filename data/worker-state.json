@@ -1,62 +1,21 @@
 {
   "cursor": 14,
-  "totalSearches": 28,
-  "checkedThisRun": 6,
+  "totalSearches": 0,
+  "checkedThisRun": 0,
   "discoveryMonthCursor": 2,
   "exploredMonth": null,
-  "exploredCandidates": 13,
-  "flexibleDealsChecked": 3,
-  "splitTicketsChecked": 1,
-  "splitComparisons": [
-    {
-      "origin": "SIN",
-      "destination": "TPE",
-      "departureDate": "2026-12-11",
-      "returnDate": "2026-12-14",
-      "currency": "USD",
-      "splitPrice": 315,
-      "roundTripPrice": 296
-    }
-  ],
+  "exploredCandidates": 0,
+  "flexibleDealsChecked": 0,
+  "splitTicketsChecked": 0,
+  "splitComparisons": [],
   "returnVerificationsAttempted": 0,
   "returnVerificationsPassed": 0,
   "providerStats": {
-    "attempted": 13,
-    "successful": 13,
+    "attempted": 0,
+    "successful": 0,
     "failed": 0,
     "skipped": 0,
-    "byKind": {
-      "date-first-return": {
-        "attempted": 1,
-        "successful": 1,
-        "failed": 0
-      },
-      "date-first-one-way": {
-        "attempted": 1,
-        "successful": 1,
-        "failed": 0
-      },
-      "explore-verify": {
-        "attempted": 3,
-        "successful": 3,
-        "failed": 0
-      },
-      "exact": {
-        "attempted": 6,
-        "successful": 6,
-        "failed": 0
-      },
-      "split-outbound": {
-        "attempted": 1,
-        "successful": 1,
-        "failed": 0
-      },
-      "split-inbound": {
-        "attempted": 1,
-        "successful": 1,
-        "failed": 0
-      }
-    },
+    "byKind": {},
     "errors": []
   },
   "lastCompletedAt": "2026-12-10T22:30:59.052Z",
@@ -79,38 +38,33 @@
     }
   },
   "constructionCursor": 0,
-  "constructionSummary": "evidence selected separate one-ways for SIN-TPE",
+  "constructionSummary": "",
   "quota": {
     "planName": "Free Plan",
     "monthlyLimit": 250,
-    "usedThisMonth": 146,
-    "remaining": 104,
+    "usedThisMonth": 0,
+    "remaining": 250,
     "reserveSearches": 10,
-    "spendableThisRun": 94,
-    "renewalDate": "2026-12-12",
+    "spendableThisRun": 240,
+    "renewalDate": "2027-01-12",
     "after": {
       "planName": "Free Plan",
       "monthlyLimit": 250,
-      "usedThisMonth": 157,
-      "remaining": 93,
+      "usedThisMonth": 0,
+      "remaining": 250,
       "reserveSearches": 10,
-      "spendableThisRun": 83,
-      "renewalDate": "2026-12-12"
+      "spendableThisRun": 240,
+      "renewalDate": "2027-01-12"
     },
-    "providerUsageDelta": 11
+    "providerUsageDelta": 0
   },
   "coverage": {
-    "eligibleSearches": 28,
-    "recentlyCoveredSearches": 11,
-    "recentlySuccessfulSearches": 11,
-    "coveragePercent": 39,
-    "destinationCount": 14,
-    "staleDestinations": [
-      "KUL",
-      "BKK",
-      "MNL",
-      "TPE"
-    ],
+    "eligibleSearches": 0,
+    "recentlyCoveredSearches": 0,
+    "recentlySuccessfulSearches": 0,
+    "coveragePercent": 100,
+    "destinationCount": 0,
+    "staleDestinations": [],
     "recentDays": 14,
     "horizonDays": 90
   },
@@ -7259,21 +7213,21 @@
   "promotions": {
     "airasia-sg": {
       "fingerprint": "af0050a1c54e1f25592455e0c57a967a3269c0affeb74fbbab759df86966a0dc",
-      "checkedAt": "2026-12-10T22:32:09.684Z",
+      "checkedAt": "2026-12-12T22:00:57.259Z",
       "url": "https://www.airasia.com/promotions/sg/",
       "candidateFingerprint": null,
       "candidateSeenCount": 0
     },
     "scoot-deals": {
-      "fingerprint": "0398bc25439153aa3977f4ce91ff214da05abd33ea962500bec41e3db44b6830",
-      "checkedAt": "2026-12-10T22:32:11.004Z",
+      "fingerprint": "e6d1daf48606578e0d4c2309cbca3d02a791eba63de4ff11f3e962b88aab167e",
+      "checkedAt": "2026-12-12T22:00:58.484Z",
       "url": "https://www.flyscoot.com/en/discover/unbeatable-travel-deals",
-      "candidateFingerprint": "e6d1daf48606578e0d4c2309cbca3d02a791eba63de4ff11f3e962b88aab167e",
-      "candidateSeenCount": 1
+      "candidateFingerprint": null,
+      "candidateSeenCount": 0
     }
   },
   "promotionErrors": [],
-  "lastRunAt": "2026-12-10T22:30:59.052Z",
+  "lastRunAt": "2026-12-12T22:00:56.648Z",
   "constructionEvidence": {
     "split-SIN-PEN": {
       "lastSelectedAt": "2026-07-20T09:32:27.473Z",
@@ -7380,8 +7334,5 @@
   },
   "dateFirstReturnCursor": 0,
   "dateFirstOneWayCursor": 0,
-  "dateFirstLaneDates": [
-    "2026-12-11/2026-12-14",
-    "2026-12-11 one-way"
-  ]
+  "dateFirstLaneDates": []
 }
